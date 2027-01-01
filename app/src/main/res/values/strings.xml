@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FXD Clap Flash</string>
+    <string name="tagline">Double-clap to toggle your flashlight. Works offline.</string>
+
+    <string name="section_permissions">Permissions</string>
+    <string name="chip_mic_ok">Microphone ✓</string>
+    <string name="chip_mic_fix">Microphone: tap to allow</string>
+    <string name="chip_camera_ok">Camera ✓</string>
+    <string name="chip_camera_fix">Camera (optional): tap</string>
+    <string name="chip_notif_ok">Notifications ✓</string>
+    <string name="chip_notif_fix">Notifications: tap to allow</string>
+    <string name="permission_blocked_title">Permission blocked</string>
+    <string name="permission_blocked_body">Android will not show the prompt again. Allow it from App Info, under Permissions.</string>
+    <string name="open_app_info">Open App Info</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+
+    <string name="section_service">Background listening</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="status_format">Status: %1$s</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="status_starting">Starting…</string>
+    <string name="status_listening">Listening for double-claps</string>
+    <string name="status_silenced">Mic is silent. Another app or the system is using or blocking it.</string>
+    <string name="status_mic_retry">Microphone unavailable. Retrying in %1$d s</string>
+    <string name="status_need_mic">Microphone permission is required</string>
+    <string name="status_start_failed">Android blocked the start. Open the app and tap Start.</string>
+    <string name="status_no_flash">Listening, but this device has no usable flash</string>
+
+    <string name="section_sensitivity">Sensitivity</string>
+    <string name="sensitivity_low">Low</string>
+    <string name="sensitivity_medium">Medium</string>
+    <string name="sensitivity_high">High</string>
+    <string name="sensitivity_hint">Use Low in noisy rooms and High if claps are missed.</string>
+
+    <string name="section_test">Test and debug</string>
+    <string name="test_torch">Test torch</string>
+    <string name="torch_unavailable">Flashlight unavailable (no flash, or the camera is in use)</string>
+    <string name="meter_idle">Start listening to see the clap meter</string>
+    <string name="meter_format">Level %1$d%%  ·  noise floor %2$d%%  ·  claps %3$d  ·  doubles %4$d</string>
+
+    <string name="section_battery">Battery</string>
+    <string name="battery_button">Disable battery optimization</string>
+    <string name="battery_done">Battery optimization is off ✓</string>
+    <string name="battery_guide_button">Phone maker settings guide</string>
+    <string name="battery_guide">Some phones stop background apps anyway. Look for these in Settings:\n\nXiaomi / Redmi / POCO: Autostart on, Battery saver: No restrictions.\nSamsung: Battery → Unrestricted; remove from Sleeping apps.\nOppo / Realme / OnePlus: Allow background activity and auto-launch.\nVivo / iQOO: Allow high background power use.\nHuawei / Honor: App launch → Manage manually, enable all.\n\nAlso lock the app in the recent-apps screen if your phone offers it.</string>
+
+    <string name="disclaimer">Important: Force Stop (in App Info) kills every service of this app. Listening stays off until you open the app and tap Start again. The same applies after a reboot. Listening keeps the microphone and CPU awake, so it uses battery. Audio is analysed on the device and never saved or sent.</string>
+
+    <string name="channel_name">Clap listening</string>
+    <string name="channel_description">Shown while the app listens for claps</string>
+    <string name="notif_toggle">Torch</string>
+    <string name="notif_stop">Stop</string>
+    <string name="notif_restart">Listening stopped. Tap to open and start again.</string>
+</resources>
